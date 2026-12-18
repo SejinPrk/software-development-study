@@ -1,0 +1,7 @@
+# 수업 자료는 올리지 않는다
+*.pdf
+
+.DS_Store
+.vscode/
+.idea/
+*.swp
